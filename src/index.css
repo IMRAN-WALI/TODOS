@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap");
+
+body {
+  background-color: #f0f2f5;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Ye main container hai jo puri screen width lega */
+.full-screen-wrapper {
+  width: 100%;
+  max-width: 95%; /* Side mein thodi jagah chodi hai taaki chipka hua na lage */
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  min-height: 50vh;
+}
+
+.todo-header h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  background: linear-gradient(135deg, #4f46e5, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtask-row {
+  background-color: #f9fafb;
+  border-left: 4px solid #4f46e5;
+}
+
+.stat-card {
+  border: 1px solid #e5e7eb;
+  transition: transform 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Table ke andar jo input field aayegi edit karte waqt uski styling */
+.table input.form-control {
+  padding: 5px 10px;
+  font-size: 0.9rem;
+  border: 1px solid #4f46e5;
+}
